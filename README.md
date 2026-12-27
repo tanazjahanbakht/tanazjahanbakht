@@ -1,7 +1,7 @@
 
 # Hello, I'm Tanaz! 👋
 
-I am a Master's student in Computer Science at TU Darmstadt with professional experience in data analytics and a strong interest in data engineering. and AI/ML. 
+I am a Master's student in Computer Science at TU Darmstadt with four years of professional experience in data analytics and a strong interest in data engineering and AI/ML engineering. 
 
 ## 🛠️ Technical Skills
 
