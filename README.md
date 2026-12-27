@@ -3,14 +3,25 @@
 <!--
 **tanazjahanbakht/tanazjahanbakht** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hello, I'm Tanaz!
+
+I am a Master's student in Computer Science at TU Darmstadt with few years of professional experience in data analytics.
+
+## Technical Skills
+- Programming: Python, SQL, R, C++
+- Data Analytics: Power BI, Excel
+- Data Engineering: Data Cleaning, Web Scraping, Reporting Automation
+
+## Currently Learning
+- Machine Learning
+- Scalable Data Management
+- Data Architecture
+
+## Areas of Interest
+- Data Analytics
+- Data Engineering
+- Artificial Intelligence
+
+## Connect with me
+[LinkedIn](https://www.linkedin.com/in/tanaz-jahanbakht)
